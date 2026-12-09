@@ -1,0 +1,42 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Frontend / Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local secrets & environment files
+.env
+.env.local
+.env.*.local
+
+# Local SQLite databases, indexes, and runtime caches (vault Markdown & .excalidraw files ARE tracked)
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+.study-app/
+vault/.index/
+vault/.cache/
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
